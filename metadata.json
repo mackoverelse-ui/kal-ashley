@@ -1,0 +1,5 @@
+{
+  "name": "VibeCheck AI Video Analyzer",
+  "description": "A powerful video feedback platform that uses Gemini AI to analyze user sentiment and generate actionable insights from viewer responses.",
+  "requestFramePermissions": []
+}
